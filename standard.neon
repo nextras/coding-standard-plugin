@@ -23,6 +23,7 @@ braces:
 blankLines:
 	afterNamespace: 2
 	betweenImportKinds: 0
+	afterPhpdocDescription: keep
 
 imports:
 	grouping:
